@@ -3,6 +3,7 @@ using HtmlAgilityPack;
 using System.Text.Json;
 using System.Data;
 using System.Text.Json.Nodes;
+using System.Globalization;
 
 
 
@@ -52,7 +53,7 @@ namespace updatingDataRelic
             return html;
         }
     }
-    //сбор данных
+    #region Сбор данных
     class DataRelic
     {
         private readonly HttpClient _client = Links.client;
@@ -170,7 +171,8 @@ namespace updatingDataRelic
         }
 
     }
-    //Модели данных
+    #endregion
+    #region Модели данных
     public class RelicState
     {
         public HashSet<string> currentRelics = new HashSet<string>();
@@ -193,7 +195,8 @@ namespace updatingDataRelic
         public string? startDate { get; set; }
         public string? endDate { get; set; }
     }
-    //создание смыловых групп
+    #endregion
+    #region Создание смыловых групп
     class SemanticGroupsService
     {
         private readonly HttpClient _client = Links.client;
@@ -305,7 +308,8 @@ namespace updatingDataRelic
             return semanticGroups;
         }
     }
-    //Сбор доп. данных варзии
+    #endregion
+    #region Сбор данных варзии
     class VarziaService
     {
         private readonly RelicState _relicState;
@@ -358,21 +362,22 @@ namespace updatingDataRelic
                 foreach (var prop in item.Value.EnumerateArray())
                 {
                     var relic = prop.GetProperty("relic").GetString()!;
-                    lastRelic.Add(relic+" Relic");
+                    lastRelic.Add(relic + " Relic");
 
                 }
 
 
 
             }
-           
+
 
             return !newRelic.SetEquals(lastRelic);
         }
 
 
     }
-    //сравнивание 
+    #endregion
+    #region Сравнение данных
     class JsonDataBuilder
     {
         private readonly string _primesJson = Links.primesJson;
@@ -581,25 +586,40 @@ namespace updatingDataRelic
         }
 
     }
-    //проверка даты
+    #endregion
+    #region Проверка даты
     class DateService
     {
         private readonly string _dateJson = Links.dateJson;
         private readonly string _varziaJson = Links.varziaJson;
+        private readonly HttpClient _client = Links.client;
+        private readonly string _urlDroptable = Links.urlDroptable;
         JsonSerializerOptions options = new JsonSerializerOptions { WriteIndented = true };
 
-
+        public async Task<DateTime> GetActualRelicDate()
+        {
+            string html = await HtmlCache.GetPageAsync(_client, _urlDroptable);
+            var doc = new HtmlDocument();
+            doc.LoadHtml(html);
+            string? dateString = doc.DocumentNode.SelectSingleNode("//p")?.InnerText.Trim();
+            dateString = dateString?.Replace("Last Update:", "").Trim();
+            if (string.IsNullOrWhiteSpace(dateString))
+                throw new Exception("Date not found");
+            DateTime dateUpdateRelic = DateTime.ParseExact(dateString, "dd MMMM, yyyy", CultureInfo.InvariantCulture);
+            return dateUpdateRelic;
+        }
         public async Task RecordDate()
         {
             var result = new Dictionary<string, object>();
-
             string date = DateTime.Now.ToString("yyyy-MM-dd");
             result["date"] = date;
+
+            DateTime  dateUpdateRelic = await GetActualRelicDate();
+            result["dateUpdateRelic"] = dateUpdateRelic.ToString("yyyy-MM-dd");
+
             await File.WriteAllTextAsync(_dateJson, JsonSerializer.Serialize(result, options));
-
-
         }
-        public async Task<DateTime?> ReadingDateMain()
+        public async Task<bool?> ReadingDateUpdate()
         {
             var jsonData = await File.ReadAllTextAsync(_dateJson);
             if (string.IsNullOrWhiteSpace(jsonData)) return null;
@@ -607,22 +627,45 @@ namespace updatingDataRelic
             var date = obj["date"]!.GetValue<string>();
             var parse = DateTime.Parse(date);
             var result = parse.AddDays(20);
-            return result;
+            return DateTime.Now.Date >= result.Date;
+        }
+        public async Task<bool> ReadingDateUpdateRelic()
+        {
+            string html = await HtmlCache.GetPageAsync(_client, _urlDroptable);
+            var doc = new HtmlDocument();
+            doc.LoadHtml(html);
+
+          DateTime actualDate = await GetActualRelicDate();
+
+            var jsonData = await File.ReadAllTextAsync(_dateJson);
+            if (string.IsNullOrWhiteSpace(jsonData)) return true;
+            var obj = JsonNode.Parse(jsonData)!.AsObject();
+            if(obj["dateUpdateRelic"] == null) return true;
+            var lastUpdateDate = obj["dateUpdateRelic"]?.GetValue<string>();
+
+            var parseLastUpdateDate = DateTime.Parse(lastUpdateDate);
+
+            return actualDate.Date > parseLastUpdateDate.Date;
+
+
+
+
         }
         public async Task<DateTime> ReadingDateVarzia()
         {
             var jsonData = await File.ReadAllTextAsync(_varziaJson);
             var obj = JsonNode.Parse(jsonData)!.AsObject();
             var endDate = obj["varziaPeriod"]?["endDate"]?.GetValue<string>();
-            if(endDate != null)
+            if (endDate != null)
             {
-                 var parseEndDate = DateTime.Parse(endDate);
-                 return parseEndDate;
+                var parseEndDate = DateTime.Parse(endDate);
+                return parseEndDate;
             }
             return DateTime.Now;
         }
     }
-    //запись 
+    #endregion
+    #region Запись 
     class JsonStorageService
     {
         JsonDataBuilder _jsonDataBuilder;
@@ -692,4 +735,6 @@ namespace updatingDataRelic
 
         }
     }
+    #endregion
 }
+

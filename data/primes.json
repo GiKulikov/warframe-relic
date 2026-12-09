@@ -2,16 +2,1372 @@
   "current": {
     "Alternox Prime": [
       {
-        "item": "Alternox Prime Stock",
-        "relic": "Axi A21"
-      },
-      {
         "item": "Alternox Prime Receiver",
         "relic": "Axi C12"
       },
       {
         "item": "Alternox Prime Receiver",
         "relic": "Axi V14"
+      }
+    ],
+    "Daikyu Prime": [
+      {
+        "item": "Daikyu Prime Blueprint",
+        "relic": "Axi C12"
+      },
+      {
+        "item": "Daikyu Prime String",
+        "relic": "Lith S18"
+      },
+      {
+        "item": "Daikyu Prime Upper Limb",
+        "relic": "Meso Y2"
+      },
+      {
+        "item": "Daikyu Prime Upper Limb",
+        "relic": "Neo C7"
+      },
+      {
+        "item": "Daikyu Prime Lower Limb",
+        "relic": "Neo K10"
+      }
+    ],
+    "Afentis Prime": [
+      {
+        "item": "Afentis Prime Blade",
+        "relic": "Meso A12"
+      },
+      {
+        "item": "Afentis Prime Barrel",
+        "relic": "Neo C10"
+      }
+    ],
+    "Yareli Prime": [
+      {
+        "item": "Yareli Prime Chassis Blueprint",
+        "relic": "Meso K9"
+      },
+      {
+        "item": "Yareli Prime Neuroptics Blueprint",
+        "relic": "Meso Y2"
+      },
+      {
+        "item": "Yareli Prime Systems Blueprint",
+        "relic": "Neo Y2"
+      }
+    ],
+    "Bronco Prime": [
+      {
+        "item": "Bronco Prime Barrel",
+        "relic": "Axi C13"
+      },
+      {
+        "item": "Bronco Prime Receiver",
+        "relic": "Lith S19"
+      },
+      {
+        "item": "Bronco Prime Barrel",
+        "relic": "Meso A12"
+      },
+      {
+        "item": "Bronco Prime Receiver",
+        "relic": "Meso V13"
+      },
+      {
+        "item": "Bronco Prime Receiver",
+        "relic": "Meso Y2"
+      },
+      {
+        "item": "Bronco Prime Blueprint",
+        "relic": "Neo K10"
+      }
+    ],
+    "Athodai Prime": [
+      {
+        "item": "Athodai Prime Blueprint",
+        "relic": "Meso K9"
+      }
+    ],
+    "Vadarya Prime": [
+      {
+        "item": "Vadarya Prime Stock",
+        "relic": "Axi C12"
+      },
+      {
+        "item": "Vadarya Prime Barrel",
+        "relic": "Lith S18"
+      },
+      {
+        "item": "Vadarya Prime Receiver",
+        "relic": "Neo C7"
+      }
+    ],
+    "Styanax Prime": [
+      {
+        "item": "Styanax Prime Neuroptics Blueprint",
+        "relic": "Lith S18"
+      },
+      {
+        "item": "Styanax Prime Chassis Blueprint",
+        "relic": "Meso Y2"
+      },
+      {
+        "item": "Styanax Prime Systems Blueprint",
+        "relic": "Neo C10"
+      }
+    ],
+    "Corufell Prime": [
+      {
+        "item": "Corufell Prime Handle",
+        "relic": "Axi C12"
+      },
+      {
+        "item": "Corufell Prime Receiver",
+        "relic": "Neo C10"
+      }
+    ],
+    "Venato Prime": [
+      {
+        "item": "Venato Prime Blade",
+        "relic": "Meso V13"
+      },
+      {
+        "item": "Venato Prime Blueprint",
+        "relic": "Neo K10"
+      },
+      {
+        "item": "Venato Prime Handle",
+        "relic": "Neo Y2"
+      }
+    ],
+    "Fang Prime": [
+      {
+        "item": "Fang Prime Blueprint",
+        "relic": "Axi V14"
+      },
+      {
+        "item": "Fang Prime Blueprint",
+        "relic": "Meso K9"
+      }
+    ],
+    "Scindo Prime": [
+      {
+        "item": "Scindo Prime Blade",
+        "relic": "Axi S8"
+      },
+      {
+        "item": "Scindo Prime Blueprint",
+        "relic": "Lith C7"
+      },
+      {
+        "item": "Scindo Prime Handle",
+        "relic": "Meso N11"
+      }
+    ],
+    "Hikou Prime": [
+      {
+        "item": "Hikou Prime Blueprint",
+        "relic": "Axi S8"
+      },
+      {
+        "item": "Hikou Prime Stars",
+        "relic": "Axi V10"
+      },
+      {
+        "item": "Hikou Prime Pouch",
+        "relic": "Lith C7"
+      }
+    ],
+    "Citrine Prime": [
+      {
+        "item": "Citrine Prime Neuroptics Blueprint",
+        "relic": "Axi C12"
+      },
+      {
+        "item": "Citrine Prime Systems Blueprint",
+        "relic": "Lith S19"
+      }
+    ],
+    "Kestrel Prime": [
+      {
+        "item": "Kestrel Prime Blueprint",
+        "relic": "Axi C12"
+      },
+      {
+        "item": "Kestrel Prime Blade",
+        "relic": "Lith S18"
+      },
+      {
+        "item": "Kestrel Prime Grip",
+        "relic": "Meso K9"
+      }
+    ],
+    "Caliban Prime": [
+      {
+        "item": "Caliban Prime Neuroptics Blueprint",
+        "relic": "Axi C13"
+      },
+      {
+        "item": "Caliban Prime Blueprint",
+        "relic": "Meso K9"
+      },
+      {
+        "item": "Caliban Prime Blueprint",
+        "relic": "Meso V13"
+      },
+      {
+        "item": "Caliban Prime Chassis Blueprint",
+        "relic": "Neo C10"
+      },
+      {
+        "item": "Caliban Prime Neuroptics Blueprint",
+        "relic": "Neo C7"
+      }
+    ],
+    "Voruna Prime": [
+      {
+        "item": "Voruna Prime Chassis Blueprint",
+        "relic": "Axi C13"
+      },
+      {
+        "item": "Voruna Prime Blueprint",
+        "relic": "Axi V14"
+      },
+      {
+        "item": "Voruna Prime Neuroptics Blueprint",
+        "relic": "Meso A12"
+      }
+    ],
+    "Braton Prime": [
+      {
+        "item": "Braton Prime Receiver",
+        "relic": "Axi C13"
+      },
+      {
+        "item": "Braton Prime Barrel",
+        "relic": "Lith S19"
+      },
+      {
+        "item": "Braton Prime Blueprint",
+        "relic": "Meso V13"
+      },
+      {
+        "item": "Braton Prime Stock",
+        "relic": "Neo C10"
+      },
+      {
+        "item": "Braton Prime Barrel",
+        "relic": "Neo C7"
+      }
+    ],
+    "Sarofang Prime": [
+      {
+        "item": "Sarofang Prime Handle",
+        "relic": "Axi C13"
+      },
+      {
+        "item": "Sarofang Prime Blade",
+        "relic": "Lith S19"
+      },
+      {
+        "item": "Sarofang Prime Handle",
+        "relic": "Meso A12"
+      }
+    ],
+    "Perigale Prime": [
+      {
+        "item": "Perigale Prime Blueprint",
+        "relic": "Meso A12"
+      },
+      {
+        "item": "Perigale Prime Receiver",
+        "relic": "Meso K9"
+      }
+    ],
+    "Burston Prime": [
+      {
+        "item": "Burston Prime Stock",
+        "relic": "Lith S18"
+      },
+      {
+        "item": "Burston Prime Barrel",
+        "relic": "Meso V13"
+      },
+      {
+        "item": "Burston Prime Stock",
+        "relic": "Neo Y2"
+      }
+    ],
+    "Kompressa Prime": [
+      {
+        "item": "Kompressa Prime Receiver",
+        "relic": "Axi V14"
+      },
+      {
+        "item": "Kompressa Prime Blueprint",
+        "relic": "Neo C7"
+      },
+      {
+        "item": "Kompressa Prime Barrel",
+        "relic": "Neo K10"
+      }
+    ],
+    "Steflos Prime": [
+      {
+        "item": "Steflos Prime Blueprint",
+        "relic": "Neo Y2"
+      }
+    ],
+    "Gyre Prime": [
+      {
+        "item": "Gyre Prime Systems Blueprint",
+        "relic": "Meso Y2"
+      },
+      {
+        "item": "Gyre Prime Systems Blueprint",
+        "relic": "Neo K10"
+      }
+    ],
+    "Lex Prime": [
+      {
+        "item": "Lex Prime Receiver",
+        "relic": "Axi V10"
+      },
+      {
+        "item": "Lex Prime Barrel",
+        "relic": "Axi V14"
+      },
+      {
+        "item": "Lex Prime Barrel",
+        "relic": "Meso N11"
+      },
+      {
+        "item": "Lex Prime Blueprint",
+        "relic": "Meso Y2"
+      },
+      {
+        "item": "Lex Prime Blueprint",
+        "relic": "Neo V9"
+      },
+      {
+        "item": "Lex Prime Blueprint",
+        "relic": "Neo Y2"
+      }
+    ],
+    "Nyx Prime": [
+      {
+        "item": "Nyx Prime Chassis Blueprint",
+        "relic": "Axi S8"
+      },
+      {
+        "item": "Nyx Prime Systems Blueprint",
+        "relic": "Lith C7"
+      },
+      {
+        "item": "Nyx Prime Neuroptics Blueprint",
+        "relic": "Meso N11"
+      },
+      {
+        "item": "Nyx Prime Blueprint",
+        "relic": "Neo V9"
+      }
+    ],
+    "Venka Prime": [
+      {
+        "item": "Venka Prime Blueprint",
+        "relic": "Axi S8"
+      },
+      {
+        "item": "Venka Prime Gauntlet",
+        "relic": "Axi V10"
+      },
+      {
+        "item": "Venka Prime Blades",
+        "relic": "Neo V9"
+      }
+    ],
+    "Cernos Prime": [
+      {
+        "item": "Cernos Prime Grip",
+        "relic": "Axi S8"
+      },
+      {
+        "item": "Cernos Prime String",
+        "relic": "Axi V10"
+      },
+      {
+        "item": "Cernos Prime Lower Limb",
+        "relic": "Lith C7"
+      },
+      {
+        "item": "Cernos Prime Upper Limb",
+        "relic": "Meso N11"
+      },
+      {
+        "item": "Cernos Prime Blueprint",
+        "relic": "Neo V9"
+      }
+    ],
+    "Valkyr Prime": [
+      {
+        "item": "Valkyr Prime Systems Blueprint",
+        "relic": "Axi V10"
+      },
+      {
+        "item": "Valkyr Prime Blueprint",
+        "relic": "Lith C7"
+      },
+      {
+        "item": "Valkyr Prime Neuroptics Blueprint",
+        "relic": "Meso N11"
+      },
+      {
+        "item": "Valkyr Prime Chassis Blueprint",
+        "relic": "Neo V9"
+      }
+    ],
+    "Orthos Prime": [
+      {
+        "item": "Orthos Prime Blueprint",
+        "relic": "Lith S19"
+      }
+    ]
+  },
+  "added": {
+    "Alternox Prime": [
+      {
+        "item": "Alternox Prime Blueprint",
+        "relic": "Axi A24"
+      },
+      {
+        "item": "Alternox Prime Stock",
+        "relic": "Lith A14"
+      },
+      {
+        "item": "Alternox Prime Receiver",
+        "relic": "Meso S16"
+      },
+      {
+        "item": "Alternox Prime Barrel",
+        "relic": "Neo A17"
+      }
+    ],
+    "Daikyu Prime": [
+      {
+        "item": "Daikyu Prime Upper Limb",
+        "relic": "Axi A24"
+      },
+      {
+        "item": "Daikyu Prime Blueprint",
+        "relic": "Axi C14"
+      },
+      {
+        "item": "Daikyu Prime Lower Limb",
+        "relic": "Lith P10"
+      },
+      {
+        "item": "Daikyu Prime Grip",
+        "relic": "Meso D10"
+      },
+      {
+        "item": "Daikyu Prime String",
+        "relic": "Neo A17"
+      }
+    ],
+    "Afentis Prime": [
+      {
+        "item": "Afentis Prime Barrel",
+        "relic": "Axi A24"
+      },
+      {
+        "item": "Afentis Prime Handle",
+        "relic": "Axi K14"
+      },
+      {
+        "item": "Afentis Prime Blueprint",
+        "relic": "Neo A17"
+      }
+    ],
+    "Yareli Prime": [
+      {
+        "item": "Yareli Prime Chassis Blueprint",
+        "relic": "Axi A24"
+      },
+      {
+        "item": "Yareli Prime Blueprint",
+        "relic": "Lith P10"
+      }
+    ],
+    "Vitrica Prime": [
+      {
+        "item": "Vitrica Prime Blueprint",
+        "relic": "Axi A24"
+      },
+      {
+        "item": "Vitrica Prime Handle",
+        "relic": "Meso V20"
+      },
+      {
+        "item": "Vitrica Prime Blade",
+        "relic": "Neo C12"
+      }
+    ],
+    "Bronco Prime": [
+      {
+        "item": "Bronco Prime Blueprint",
+        "relic": "Axi A24"
+      },
+      {
+        "item": "Bronco Prime Barrel",
+        "relic": "Axi F6"
+      },
+      {
+        "item": "Bronco Prime Receiver",
+        "relic": "Lith G16"
+      },
+      {
+        "item": "Bronco Prime Receiver",
+        "relic": "Lith V12"
+      },
+      {
+        "item": "Bronco Prime Barrel",
+        "relic": "Meso S16"
+      },
+      {
+        "item": "Bronco Prime Blueprint",
+        "relic": "Meso S24"
+      }
+    ],
+    "Athodai Prime": [
+      {
+        "item": "Athodai Prime Barrel",
+        "relic": "Axi A25"
+      },
+      {
+        "item": "Athodai Prime Receiver",
+        "relic": "Lith A14"
+      },
+      {
+        "item": "Athodai Prime Blueprint",
+        "relic": "Meso V18"
+      }
+    ],
+    "Vadarya Prime": [
+      {
+        "item": "Vadarya Prime Receiver",
+        "relic": "Axi A25"
+      },
+      {
+        "item": "Vadarya Prime Stock",
+        "relic": "Axi C14"
+      },
+      {
+        "item": "Vadarya Prime Barrel",
+        "relic": "Lith V12"
+      },
+      {
+        "item": "Vadarya Prime Blueprint",
+        "relic": "Meso V18"
+      },
+      {
+        "item": "Vadarya Prime Blueprint",
+        "relic": "Meso V20"
+      }
+    ],
+    "Styanax Prime": [
+      {
+        "item": "Styanax Prime Systems Blueprint",
+        "relic": "Axi A25"
+      },
+      {
+        "item": "Styanax Prime Blueprint",
+        "relic": "Axi K13"
+      },
+      {
+        "item": "Styanax Prime Blueprint",
+        "relic": "Lith R6"
+      }
+    ],
+    "Corufell Prime": [
+      {
+        "item": "Corufell Prime Stock",
+        "relic": "Axi A25"
+      },
+      {
+        "item": "Corufell Prime Blueprint",
+        "relic": "Meso S16"
+      }
+    ],
+    "Venato Prime": [
+      {
+        "item": "Venato Prime Handle",
+        "relic": "Axi A25"
+      },
+      {
+        "item": "Venato Prime Blueprint",
+        "relic": "Meso S16"
+      }
+    ],
+    "Fang Prime": [
+      {
+        "item": "Fang Prime Blueprint",
+        "relic": "Axi A25"
+      },
+      {
+        "item": "Fang Prime Blade",
+        "relic": "Lith G15"
+      },
+      {
+        "item": "Fang Prime Handle",
+        "relic": "Lith R6"
+      }
+    ],
+    "Akjagara Prime": [
+      {
+        "item": "Akjagara Prime Barrel",
+        "relic": "Axi A27"
+      },
+      {
+        "item": "Akjagara Prime Link",
+        "relic": "Lith M11"
+      },
+      {
+        "item": "Akjagara Prime Blueprint",
+        "relic": "Meso E9"
+      },
+      {
+        "item": "Akjagara Prime Receiver",
+        "relic": "Neo D11"
+      }
+    ],
+    "Scindo Prime": [
+      {
+        "item": "Scindo Prime Handle",
+        "relic": "Axi A27"
+      },
+      {
+        "item": "Scindo Prime Blueprint",
+        "relic": "Axi N26"
+      },
+      {
+        "item": "Scindo Prime Blade",
+        "relic": "Axi S22"
+      }
+    ],
+    "Mag Prime": [
+      {
+        "item": "Mag Prime Chassis Blueprint",
+        "relic": "Axi A27"
+      },
+      {
+        "item": "Mag Prime Blueprint",
+        "relic": "Lith M11"
+      },
+      {
+        "item": "Mag Prime Systems Blueprint",
+        "relic": "Lith M12"
+      },
+      {
+        "item": "Mag Prime Neuroptics Blueprint",
+        "relic": "Lith V20"
+      }
+    ],
+    "Ember Prime": [
+      {
+        "item": "Ember Prime Neuroptics Blueprint",
+        "relic": "Axi A27"
+      },
+      {
+        "item": "Ember Prime Chassis Blueprint",
+        "relic": "Meso C16"
+      },
+      {
+        "item": "Ember Prime Blueprint",
+        "relic": "Meso E9"
+      },
+      {
+        "item": "Ember Prime Systems Blueprint",
+        "relic": "Neo R7"
+      }
+    ],
+    "Hikou Prime": [
+      {
+        "item": "Hikou Prime Blueprint",
+        "relic": "Axi A27"
+      },
+      {
+        "item": "Hikou Prime Stars",
+        "relic": "Lith N27"
+      },
+      {
+        "item": "Hikou Prime Pouch",
+        "relic": "Meso S23"
+      }
+    ],
+    "Boar Prime": [
+      {
+        "item": "Boar Prime Stock",
+        "relic": "Axi B13"
+      },
+      {
+        "item": "Boar Prime Blueprint",
+        "relic": "Meso C16"
+      },
+      {
+        "item": "Boar Prime Barrel",
+        "relic": "Meso S23"
+      },
+      {
+        "item": "Boar Prime Receiver",
+        "relic": "Neo A26"
+      }
+    ],
+    "Frost Prime": [
+      {
+        "item": "Frost Prime Systems Blueprint",
+        "relic": "Axi B13"
+      },
+      {
+        "item": "Frost Prime Blueprint",
+        "relic": "Axi F6"
+      },
+      {
+        "item": "Frost Prime Neuroptics Blueprint",
+        "relic": "Axi S22"
+      },
+      {
+        "item": "Frost Prime Chassis Blueprint",
+        "relic": "Neo A26"
+      }
+    ],
+    "Mesa Prime": [
+      {
+        "item": "Mesa Prime Chassis Blueprint",
+        "relic": "Axi B13"
+      },
+      {
+        "item": "Mesa Prime Neuroptics Blueprint",
+        "relic": "Lith M12"
+      },
+      {
+        "item": "Mesa Prime Systems Blueprint",
+        "relic": "Lith O8"
+      },
+      {
+        "item": "Mesa Prime Blueprint",
+        "relic": "Neo L9"
+      }
+    ],
+    "Carrier Prime": [
+      {
+        "item": "Carrier Prime",
+        "relic": "Axi B13"
+      },
+      {
+        "item": "Carrier Prime Cerebrum",
+        "relic": "Meso C16"
+      },
+      {
+        "item": "Carrier Prime Carapace",
+        "relic": "Meso E9"
+      },
+      {
+        "item": "Carrier Prime Systems",
+        "relic": "Meso S23"
+      }
+    ],
+    "Vectis Prime": [
+      {
+        "item": "Vectis Prime Barrel",
+        "relic": "Axi B13"
+      },
+      {
+        "item": "Vectis Prime Blueprint",
+        "relic": "Lith M12"
+      },
+      {
+        "item": "Vectis Prime Receiver",
+        "relic": "Lith V20"
+      },
+      {
+        "item": "Vectis Prime Stock",
+        "relic": "Meso V19"
+      }
+    ],
+    "Citrine Prime": [
+      {
+        "item": "Citrine Prime Blueprint",
+        "relic": "Axi C14"
+      },
+      {
+        "item": "Citrine Prime Chassis Blueprint",
+        "relic": "Neo R6"
+      }
+    ],
+    "Kestrel Prime": [
+      {
+        "item": "Kestrel Prime Blueprint",
+        "relic": "Axi K13"
+      },
+      {
+        "item": "Kestrel Prime Blade",
+        "relic": "Meso V20"
+      }
+    ],
+    "Caliban Prime": [
+      {
+        "item": "Caliban Prime Chassis Blueprint",
+        "relic": "Axi K13"
+      },
+      {
+        "item": "Caliban Prime Chassis Blueprint",
+        "relic": "Lith P10"
+      },
+      {
+        "item": "Caliban Prime Blueprint",
+        "relic": "Meso V18"
+      },
+      {
+        "item": "Caliban Prime Systems Blueprint",
+        "relic": "Neo C12"
+      }
+    ],
+    "Voruna Prime": [
+      {
+        "item": "Voruna Prime Systems Blueprint",
+        "relic": "Lith V12"
+      },
+      {
+        "item": "Voruna Prime Chassis Blueprint",
+        "relic": "Meso D10"
+      },
+      {
+        "item": "Voruna Prime Neuroptics Blueprint",
+        "relic": "Neo R6"
+      }
+    ],
+    "Braton Prime": [
+      {
+        "item": "Braton Prime Stock",
+        "relic": "Lith A14"
+      },
+      {
+        "item": "Braton Prime Blueprint",
+        "relic": "Lith V12"
+      },
+      {
+        "item": "Braton Prime Barrel",
+        "relic": "Neo R6"
+      }
+    ],
+    "Sarofang Prime": [
+      {
+        "item": "Sarofang Prime Blueprint",
+        "relic": "Meso D10"
+      },
+      {
+        "item": "Sarofang Prime Handle",
+        "relic": "Neo A17"
+      }
+    ],
+    "Perigale Prime": [
+      {
+        "item": "Perigale Prime Receiver",
+        "relic": "Axi C14"
+      },
+      {
+        "item": "Perigale Prime Barrel",
+        "relic": "Lith P10"
+      },
+      {
+        "item": "Perigale Prime Stock",
+        "relic": "Lith R6"
+      },
+      {
+        "item": "Perigale Prime Blueprint",
+        "relic": "Meso D10"
+      }
+    ],
+    "Burston Prime": [
+      {
+        "item": "Burston Prime Stock",
+        "relic": "Axi C14"
+      },
+      {
+        "item": "Burston Prime Blueprint",
+        "relic": "Lith P10"
+      },
+      {
+        "item": "Burston Prime Receiver",
+        "relic": "Meso V18"
+      },
+      {
+        "item": "Burston Prime Blueprint",
+        "relic": "Neo C12"
+      }
+    ],
+    "Redeemer Prime": [
+      {
+        "item": "Redeemer Prime Blueprint",
+        "relic": "Axi F6"
+      },
+      {
+        "item": "Redeemer Prime Blade",
+        "relic": "Lith O8"
+      },
+      {
+        "item": "Redeemer Prime Handle",
+        "relic": "Neo R7"
+      }
+    ],
+    "Reaper Prime": [
+      {
+        "item": "Reaper Prime Blade",
+        "relic": "Axi F6"
+      },
+      {
+        "item": "Reaper Prime Handle",
+        "relic": "Axi N26"
+      },
+      {
+        "item": "Reaper Prime Blueprint",
+        "relic": "Lith N27"
+      }
+    ],
+    "Latron Prime": [
+      {
+        "item": "Latron Prime Barrel",
+        "relic": "Axi F6"
+      },
+      {
+        "item": "Latron Prime Receiver",
+        "relic": "Lith O8"
+      },
+      {
+        "item": "Latron Prime Stock",
+        "relic": "Lith V20"
+      },
+      {
+        "item": "Latron Prime Blueprint",
+        "relic": "Neo R7"
+      }
+    ],
+    "Kompressa Prime": [
+      {
+        "item": "Kompressa Prime Barrel",
+        "relic": "Axi K13"
+      },
+      {
+        "item": "Kompressa Prime Receiver",
+        "relic": "Axi K14"
+      },
+      {
+        "item": "Kompressa Prime Blueprint",
+        "relic": "Lith R6"
+      },
+      {
+        "item": "Kompressa Prime Receiver",
+        "relic": "Meso V20"
+      }
+    ],
+    "Rauta Prime": [
+      {
+        "item": "Rauta Prime Stock",
+        "relic": "Axi K13"
+      },
+      {
+        "item": "Rauta Prime Blueprint",
+        "relic": "Lith R6"
+      },
+      {
+        "item": "Rauta Prime Barrel",
+        "relic": "Meso V18"
+      },
+      {
+        "item": "Rauta Prime Receiver",
+        "relic": "Neo R6"
+      }
+    ],
+    "Steflos Prime": [
+      {
+        "item": "Steflos Prime Receiver",
+        "relic": "Axi K13"
+      },
+      {
+        "item": "Steflos Prime Stock",
+        "relic": "Lith V12"
+      },
+      {
+        "item": "Steflos Prime Barrel",
+        "relic": "Meso S16"
+      }
+    ],
+    "Kullervo Prime": [
+      {
+        "item": "Kullervo Prime Neuroptics Blueprint",
+        "relic": "Axi K14"
+      },
+      {
+        "item": "Kullervo Prime Chassis Blueprint",
+        "relic": "Lith A14"
+      },
+      {
+        "item": "Kullervo Prime Systems Blueprint",
+        "relic": "Meso S16"
+      },
+      {
+        "item": "Kullervo Prime Blueprint",
+        "relic": "Neo A17"
+      }
+    ],
+    "Gyre Prime": [
+      {
+        "item": "Gyre Prime Chassis Blueprint",
+        "relic": "Axi K14"
+      },
+      {
+        "item": "Gyre Prime Neuroptics Blueprint",
+        "relic": "Lith G15"
+      },
+      {
+        "item": "Gyre Prime Systems Blueprint",
+        "relic": "Meso D10"
+      },
+      {
+        "item": "Gyre Prime Blueprint",
+        "relic": "Neo C12"
+      }
+    ],
+    "Paris Prime": [
+      {
+        "item": "Paris Prime Blueprint",
+        "relic": "Axi K14"
+      },
+      {
+        "item": "Paris Prime Grip",
+        "relic": "Lith G15"
+      },
+      {
+        "item": "Paris Prime String",
+        "relic": "Lith V12"
+      },
+      {
+        "item": "Paris Prime Upper Limb",
+        "relic": "Meso V20"
+      },
+      {
+        "item": "Paris Prime Lower Limb",
+        "relic": "Neo R6"
+      }
+    ],
+    "Lex Prime": [
+      {
+        "item": "Lex Prime Barrel",
+        "relic": "Axi K14"
+      },
+      {
+        "item": "Lex Prime Receiver",
+        "relic": "Lith G15"
+      },
+      {
+        "item": "Lex Prime Receiver",
+        "relic": "Neo C12"
+      }
+    ],
+    "Nyx Prime": [
+      {
+        "item": "Nyx Prime Neuroptics Blueprint",
+        "relic": "Axi N26"
+      },
+      {
+        "item": "Nyx Prime Chassis Blueprint",
+        "relic": "Lith M12"
+      },
+      {
+        "item": "Nyx Prime Systems Blueprint",
+        "relic": "Meso E9"
+      },
+      {
+        "item": "Nyx Prime Blueprint",
+        "relic": "Neo R7"
+      }
+    ],
+    "Volt Prime": [
+      {
+        "item": "Volt Prime Chassis Blueprint",
+        "relic": "Axi N26"
+      },
+      {
+        "item": "Volt Prime Systems Blueprint",
+        "relic": "Lith M11"
+      },
+      {
+        "item": "Volt Prime Blueprint",
+        "relic": "Lith V20"
+      },
+      {
+        "item": "Volt Prime Neuroptics Blueprint",
+        "relic": "Meso V19"
+      }
+    ],
+    "Vasto Prime": [
+      {
+        "item": "Vasto Prime Receiver",
+        "relic": "Axi N26"
+      },
+      {
+        "item": "Vasto Prime Blueprint",
+        "relic": "Axi S22"
+      },
+      {
+        "item": "Vasto Prime Barrel",
+        "relic": "Neo D11"
+      }
+    ],
+    "Nova Prime": [
+      {
+        "item": "Nova Prime Blueprint",
+        "relic": "Axi S22"
+      },
+      {
+        "item": "Nova Prime Chassis Blueprint",
+        "relic": "Lith N27"
+      },
+      {
+        "item": "Nova Prime Systems Blueprint",
+        "relic": "Meso S23"
+      },
+      {
+        "item": "Nova Prime Neuroptics Blueprint",
+        "relic": "Neo D11"
+      }
+    ],
+    "Ash Prime": [
+      {
+        "item": "Ash Prime Chassis Blueprint",
+        "relic": "Axi S22"
+      },
+      {
+        "item": "Ash Prime Blueprint",
+        "relic": "Lith N27"
+      },
+      {
+        "item": "Ash Prime Neuroptics Blueprint",
+        "relic": "Meso C16"
+      },
+      {
+        "item": "Ash Prime Systems Blueprint",
+        "relic": "Neo A26"
+      }
+    ],
+    "Orthos Prime": [
+      {
+        "item": "Orthos Prime Handle",
+        "relic": "Lith A14"
+      },
+      {
+        "item": "Orthos Prime Blade",
+        "relic": "Meso V18"
+      }
+    ],
+    "Akbronco Prime": [
+      {
+        "item": "Akbronco Prime Blueprint",
+        "relic": "Lith G15"
+      },
+      {
+        "item": "Akbronco Prime Blueprint",
+        "relic": "Meso B14"
+      },
+      {
+        "item": "Akbronco Prime Link",
+        "relic": "Neo R6"
+      }
+    ],
+    "Glaive Prime": [
+      {
+        "item": "Glaive Prime Blueprint",
+        "relic": "Lith G16"
+      },
+      {
+        "item": "Glaive Prime Disc",
+        "relic": "Meso B14"
+      },
+      {
+        "item": "Glaive Prime Blade",
+        "relic": "Neo R8"
+      }
+    ],
+    "Boltor Prime": [
+      {
+        "item": "Boltor Prime Receiver",
+        "relic": "Lith G16"
+      },
+      {
+        "item": "Boltor Prime Blueprint",
+        "relic": "Meso B14"
+      },
+      {
+        "item": "Boltor Prime Barrel",
+        "relic": "Meso S24"
+      },
+      {
+        "item": "Boltor Prime Stock",
+        "relic": "Neo R8"
+      }
+    ],
+    "Sicarus Prime": [
+      {
+        "item": "Sicarus Prime Blueprint",
+        "relic": "Lith G16"
+      },
+      {
+        "item": "Sicarus Prime Receiver",
+        "relic": "Meso S24"
+      },
+      {
+        "item": "Sicarus Prime Barrel",
+        "relic": "Neo R8"
+      }
+    ],
+    "Rhino Prime": [
+      {
+        "item": "Rhino Prime Systems Blueprint",
+        "relic": "Lith G16"
+      },
+      {
+        "item": "Rhino Prime Chassis Blueprint",
+        "relic": "Meso B14"
+      },
+      {
+        "item": "Rhino Prime Neuroptics Blueprint",
+        "relic": "Meso S24"
+      },
+      {
+        "item": "Rhino Prime Blueprint",
+        "relic": "Neo R8"
+      }
+    ],
+    "Bo Prime": [
+      {
+        "item": "Bo Prime Blueprint",
+        "relic": "Lith M11"
+      },
+      {
+        "item": "Bo Prime Ornament",
+        "relic": "Lith M12"
+      },
+      {
+        "item": "Bo Prime Handle",
+        "relic": "Meso E9"
+      }
+    ],
+    "Wyrm Prime": [
+      {
+        "item": "Wyrm Prime Cerebrum",
+        "relic": "Lith M11"
+      },
+      {
+        "item": "Wyrm Prime Systems",
+        "relic": "Lith V20"
+      },
+      {
+        "item": "Wyrm Prime",
+        "relic": "Meso V19"
+      },
+      {
+        "item": "Wyrm Prime Carapace",
+        "relic": "Neo L9"
+      }
+    ],
+    "Dakra Prime": [
+      {
+        "item": "Dakra Prime Blueprint",
+        "relic": "Lith N27"
+      },
+      {
+        "item": "Dakra Prime Handle",
+        "relic": "Meso V19"
+      },
+      {
+        "item": "Dakra Prime Blade",
+        "relic": "Neo D11"
+      }
+    ],
+    "Odonata Prime": [
+      {
+        "item": "Odonata Prime Wings Blueprint",
+        "relic": "Lith O8"
+      },
+      {
+        "item": "Odonata Prime Systems Blueprint",
+        "relic": "Meso C16"
+      },
+      {
+        "item": "Odonata Prime Blueprint",
+        "relic": "Neo L9"
+      },
+      {
+        "item": "Odonata Prime Harness Blueprint",
+        "relic": "Neo R7"
+      }
+    ],
+    "Loki Prime": [
+      {
+        "item": "Loki Prime Neuroptics Blueprint",
+        "relic": "Lith O8"
+      },
+      {
+        "item": "Loki Prime Blueprint",
+        "relic": "Neo A26"
+      },
+      {
+        "item": "Loki Prime Chassis Blueprint",
+        "relic": "Neo D11"
+      },
+      {
+        "item": "Loki Prime Systems Blueprint",
+        "relic": "Neo L9"
+      }
+    ],
+    "Ankyros Prime": [
+      {
+        "item": "Ankyros Prime Blueprint",
+        "relic": "Meso B14"
+      },
+      {
+        "item": "Ankyros Prime Blade",
+        "relic": "Meso S24"
+      },
+      {
+        "item": "Ankyros Prime Gauntlet",
+        "relic": "Neo R8"
+      }
+    ],
+    "Soma Prime": [
+      {
+        "item": "Soma Prime Stock",
+        "relic": "Meso S23"
+      },
+      {
+        "item": "Soma Prime Blueprint",
+        "relic": "Meso V19"
+      },
+      {
+        "item": "Soma Prime Receiver",
+        "relic": "Neo A26"
+      },
+      {
+        "item": "Soma Prime Barrel",
+        "relic": "Neo L9"
+      }
+    ]
+  },
+  "removed": {
+    "Alternox Prime": [
+      {
+        "item": "Alternox Prime Stock",
+        "relic": "Axi A21"
       },
       {
         "item": "Alternox Prime Blueprint",
@@ -28,16 +1384,8 @@
         "relic": "Axi A21"
       },
       {
-        "item": "Voruna Prime Blueprint",
-        "relic": "Axi V14"
-      },
-      {
         "item": "Voruna Prime Systems Blueprint",
         "relic": "Lith V11"
-      },
-      {
-        "item": "Voruna Prime Neuroptics Blueprint",
-        "relic": "Meso A12"
       },
       {
         "item": "Voruna Prime Neuroptics Blueprint",
@@ -46,10 +1394,6 @@
       {
         "item": "Voruna Prime Systems Blueprint",
         "relic": "Meso V17"
-      },
-      {
-        "item": "Voruna Prime Chassis Blueprint",
-        "relic": "Axi C13"
       }
     ],
     "Cedo Prime": [
@@ -84,18 +1428,6 @@
         "relic": "Axi A21"
       },
       {
-        "item": "Styanax Prime Neuroptics Blueprint",
-        "relic": "Lith S18"
-      },
-      {
-        "item": "Styanax Prime Chassis Blueprint",
-        "relic": "Meso Y2"
-      },
-      {
-        "item": "Styanax Prime Systems Blueprint",
-        "relic": "Neo C10"
-      },
-      {
         "item": "Styanax Prime Blueprint",
         "relic": "Neo V13"
       }
@@ -106,24 +1438,12 @@
         "relic": "Axi A21"
       },
       {
-        "item": "Vadarya Prime Stock",
-        "relic": "Axi C12"
-      },
-      {
         "item": "Vadarya Prime Receiver",
         "relic": "Lith G14"
       },
       {
-        "item": "Vadarya Prime Barrel",
-        "relic": "Lith S18"
-      },
-      {
         "item": "Vadarya Prime Receiver",
         "relic": "Neo C11"
-      },
-      {
-        "item": "Vadarya Prime Receiver",
-        "relic": "Neo C7"
       },
       {
         "item": "Vadarya Prime Blueprint",
@@ -136,16 +1456,8 @@
         "relic": "Axi A22"
       },
       {
-        "item": "Afentis Prime Blade",
-        "relic": "Meso A12"
-      },
-      {
         "item": "Afentis Prime Handle",
         "relic": "Meso D9"
-      },
-      {
-        "item": "Afentis Prime Barrel",
-        "relic": "Neo C10"
       }
     ],
     "Kompressa Prime": [
@@ -154,24 +1466,12 @@
         "relic": "Axi A22"
       },
       {
-        "item": "Kompressa Prime Receiver",
-        "relic": "Axi V14"
-      },
-      {
         "item": "Kompressa Prime Blueprint",
         "relic": "Lith V11"
       },
       {
         "item": "Kompressa Prime Blueprint",
         "relic": "Meso C11"
-      },
-      {
-        "item": "Kompressa Prime Blueprint",
-        "relic": "Neo C7"
-      },
-      {
-        "item": "Kompressa Prime Barrel",
-        "relic": "Neo K10"
       }
     ],
     "Dual Zoren Prime": [
@@ -218,49 +1518,17 @@
         "relic": "Lith C15"
       },
       {
-        "item": "Burston Prime Stock",
-        "relic": "Lith S18"
-      },
-      {
         "item": "Burston Prime Blueprint",
         "relic": "Meso D9"
-      },
-      {
-        "item": "Burston Prime Barrel",
-        "relic": "Meso V13"
-      },
-      {
-        "item": "Burston Prime Stock",
-        "relic": "Neo Y2"
       }
     ],
     "Venato Prime": [
       {
         "item": "Venato Prime Handle",
         "relic": "Axi A22"
-      },
-      {
-        "item": "Venato Prime Blade",
-        "relic": "Meso V13"
-      },
-      {
-        "item": "Venato Prime Blueprint",
-        "relic": "Neo K10"
-      },
-      {
-        "item": "Venato Prime Handle",
-        "relic": "Neo Y2"
       }
     ],
     "Citrine Prime": [
-      {
-        "item": "Citrine Prime Neuroptics Blueprint",
-        "relic": "Axi C12"
-      },
-      {
-        "item": "Citrine Prime Systems Blueprint",
-        "relic": "Lith S19"
-      },
       {
         "item": "Citrine Prime Blueprint",
         "relic": "Meso C11"
@@ -272,27 +1540,11 @@
     ],
     "Kestrel Prime": [
       {
-        "item": "Kestrel Prime Blueprint",
-        "relic": "Axi C12"
-      },
-      {
         "item": "Kestrel Prime Blade",
         "relic": "Lith L8"
-      },
-      {
-        "item": "Kestrel Prime Blade",
-        "relic": "Lith S18"
-      },
-      {
-        "item": "Kestrel Prime Grip",
-        "relic": "Meso K9"
       }
     ],
     "Corufell Prime": [
-      {
-        "item": "Corufell Prime Handle",
-        "relic": "Axi C12"
-      },
       {
         "item": "Corufell Prime Stock",
         "relic": "Lith C15"
@@ -300,24 +1552,12 @@
       {
         "item": "Corufell Prime Blueprint",
         "relic": "Meso V17"
-      },
-      {
-        "item": "Corufell Prime Receiver",
-        "relic": "Neo C10"
       }
     ],
     "Daikyu Prime": [
       {
-        "item": "Daikyu Prime Blueprint",
-        "relic": "Axi C12"
-      },
-      {
         "item": "Daikyu Prime String",
         "relic": "Lith C15"
-      },
-      {
-        "item": "Daikyu Prime String",
-        "relic": "Lith S18"
       },
       {
         "item": "Daikyu Prime Upper Limb",
@@ -328,20 +1568,8 @@
         "relic": "Meso D8"
       },
       {
-        "item": "Daikyu Prime Upper Limb",
-        "relic": "Meso Y2"
-      },
-      {
         "item": "Daikyu Prime Blueprint",
         "relic": "Neo C11"
-      },
-      {
-        "item": "Daikyu Prime Upper Limb",
-        "relic": "Neo C7"
-      },
-      {
-        "item": "Daikyu Prime Lower Limb",
-        "relic": "Neo K10"
       }
     ],
     "Caliban Prime": [
@@ -358,35 +1586,11 @@
         "relic": "Lith V11"
       },
       {
-        "item": "Caliban Prime Blueprint",
-        "relic": "Meso K9"
-      },
-      {
-        "item": "Caliban Prime Blueprint",
-        "relic": "Meso V13"
-      },
-      {
-        "item": "Caliban Prime Chassis Blueprint",
-        "relic": "Neo C10"
-      },
-      {
         "item": "Caliban Prime Systems Blueprint",
         "relic": "Neo C11"
-      },
-      {
-        "item": "Caliban Prime Neuroptics Blueprint",
-        "relic": "Neo C7"
-      },
-      {
-        "item": "Caliban Prime Neuroptics Blueprint",
-        "relic": "Axi C13"
       }
     ],
     "Braton Prime": [
-      {
-        "item": "Braton Prime Barrel",
-        "relic": "Lith S19"
-      },
       {
         "item": "Braton Prime Stock",
         "relic": "Lith V11"
@@ -394,33 +1598,9 @@
       {
         "item": "Braton Prime Blueprint",
         "relic": "Meso D8"
-      },
-      {
-        "item": "Braton Prime Blueprint",
-        "relic": "Meso V13"
-      },
-      {
-        "item": "Braton Prime Stock",
-        "relic": "Neo C10"
-      },
-      {
-        "item": "Braton Prime Barrel",
-        "relic": "Neo C7"
-      },
-      {
-        "item": "Braton Prime Receiver",
-        "relic": "Axi C13"
       }
     ],
     "Sarofang Prime": [
-      {
-        "item": "Sarofang Prime Blade",
-        "relic": "Lith S19"
-      },
-      {
-        "item": "Sarofang Prime Handle",
-        "relic": "Meso A12"
-      },
       {
         "item": "Sarofang Prime Blueprint",
         "relic": "Neo A16"
@@ -428,40 +1608,12 @@
       {
         "item": "Sarofang Prime Handle",
         "relic": "Neo V13"
-      },
-      {
-        "item": "Sarofang Prime Handle",
-        "relic": "Axi C13"
       }
     ],
     "Bronco Prime": [
       {
-        "item": "Bronco Prime Receiver",
-        "relic": "Lith S19"
-      },
-      {
-        "item": "Bronco Prime Barrel",
-        "relic": "Meso A12"
-      },
-      {
         "item": "Bronco Prime Barrel",
         "relic": "Meso D8"
-      },
-      {
-        "item": "Bronco Prime Receiver",
-        "relic": "Meso V13"
-      },
-      {
-        "item": "Bronco Prime Receiver",
-        "relic": "Meso Y2"
-      },
-      {
-        "item": "Bronco Prime Blueprint",
-        "relic": "Neo K10"
-      },
-      {
-        "item": "Bronco Prime Barrel",
-        "relic": "Axi C13"
       }
     ],
     "Orthos Prime": [
@@ -472,10 +1624,6 @@
       {
         "item": "Orthos Prime Handle",
         "relic": "Lith L8"
-      },
-      {
-        "item": "Orthos Prime Blueprint",
-        "relic": "Lith S19"
       },
       {
         "item": "Orthos Prime Handle",
@@ -489,31 +1637,7 @@
       },
       {
         "item": "Lex Prime Receiver",
-        "relic": "Axi V10"
-      },
-      {
-        "item": "Lex Prime Barrel",
-        "relic": "Axi V14"
-      },
-      {
-        "item": "Lex Prime Barrel",
-        "relic": "Meso N11"
-      },
-      {
-        "item": "Lex Prime Blueprint",
-        "relic": "Meso Y2"
-      },
-      {
-        "item": "Lex Prime Receiver",
         "relic": "Neo C11"
-      },
-      {
-        "item": "Lex Prime Blueprint",
-        "relic": "Neo V9"
-      },
-      {
-        "item": "Lex Prime Blueprint",
-        "relic": "Neo Y2"
       }
     ],
     "Lavos Prime": [
@@ -590,14 +1714,6 @@
         "relic": "Lith L8"
       },
       {
-        "item": "Perigale Prime Blueprint",
-        "relic": "Meso A12"
-      },
-      {
-        "item": "Perigale Prime Receiver",
-        "relic": "Meso K9"
-      },
-      {
         "item": "Perigale Prime Stock",
         "relic": "Neo A16"
       }
@@ -606,10 +1722,6 @@
       {
         "item": "Athodai Prime Receiver",
         "relic": "Axi P10"
-      },
-      {
-        "item": "Athodai Prime Blueprint",
-        "relic": "Meso K9"
       },
       {
         "item": "Athodai Prime Barrel",
@@ -622,20 +1734,12 @@
         "relic": "Axi P10"
       },
       {
-        "item": "Fang Prime Blueprint",
-        "relic": "Axi V14"
-      },
-      {
         "item": "Fang Prime Blade",
         "relic": "Lith A13"
       },
       {
         "item": "Fang Prime Handle",
         "relic": "Lith G14"
-      },
-      {
-        "item": "Fang Prime Blueprint",
-        "relic": "Meso K9"
       }
     ],
     "Steflos Prime": [
@@ -650,10 +1754,6 @@
       {
         "item": "Steflos Prime Stock",
         "relic": "Meso D9"
-      },
-      {
-        "item": "Steflos Prime Blueprint",
-        "relic": "Neo Y2"
       }
     ],
     "Gyre Prime": [
@@ -668,114 +1768,6 @@
       {
         "item": "Gyre Prime Neuroptics Blueprint",
         "relic": "Lith G14"
-      },
-      {
-        "item": "Gyre Prime Systems Blueprint",
-        "relic": "Meso Y2"
-      },
-      {
-        "item": "Gyre Prime Systems Blueprint",
-        "relic": "Neo K10"
-      }
-    ],
-    "Scindo Prime": [
-      {
-        "item": "Scindo Prime Blade",
-        "relic": "Axi S8"
-      },
-      {
-        "item": "Scindo Prime Blueprint",
-        "relic": "Lith C7"
-      },
-      {
-        "item": "Scindo Prime Handle",
-        "relic": "Meso N11"
-      }
-    ],
-    "Venka Prime": [
-      {
-        "item": "Venka Prime Blueprint",
-        "relic": "Axi S8"
-      },
-      {
-        "item": "Venka Prime Gauntlet",
-        "relic": "Axi V10"
-      },
-      {
-        "item": "Venka Prime Blades",
-        "relic": "Neo V9"
-      }
-    ],
-    "Nyx Prime": [
-      {
-        "item": "Nyx Prime Chassis Blueprint",
-        "relic": "Axi S8"
-      },
-      {
-        "item": "Nyx Prime Systems Blueprint",
-        "relic": "Lith C7"
-      },
-      {
-        "item": "Nyx Prime Neuroptics Blueprint",
-        "relic": "Meso N11"
-      },
-      {
-        "item": "Nyx Prime Blueprint",
-        "relic": "Neo V9"
-      }
-    ],
-    "Cernos Prime": [
-      {
-        "item": "Cernos Prime Grip",
-        "relic": "Axi S8"
-      },
-      {
-        "item": "Cernos Prime String",
-        "relic": "Axi V10"
-      },
-      {
-        "item": "Cernos Prime Lower Limb",
-        "relic": "Lith C7"
-      },
-      {
-        "item": "Cernos Prime Upper Limb",
-        "relic": "Meso N11"
-      },
-      {
-        "item": "Cernos Prime Blueprint",
-        "relic": "Neo V9"
-      }
-    ],
-    "Hikou Prime": [
-      {
-        "item": "Hikou Prime Blueprint",
-        "relic": "Axi S8"
-      },
-      {
-        "item": "Hikou Prime Stars",
-        "relic": "Axi V10"
-      },
-      {
-        "item": "Hikou Prime Pouch",
-        "relic": "Lith C7"
-      }
-    ],
-    "Valkyr Prime": [
-      {
-        "item": "Valkyr Prime Systems Blueprint",
-        "relic": "Axi V10"
-      },
-      {
-        "item": "Valkyr Prime Blueprint",
-        "relic": "Lith C7"
-      },
-      {
-        "item": "Valkyr Prime Neuroptics Blueprint",
-        "relic": "Meso N11"
-      },
-      {
-        "item": "Valkyr Prime Chassis Blueprint",
-        "relic": "Neo V9"
       }
     ],
     "Yareli Prime": [
@@ -789,19 +1781,7 @@
       },
       {
         "item": "Yareli Prime Chassis Blueprint",
-        "relic": "Meso K9"
-      },
-      {
-        "item": "Yareli Prime Neuroptics Blueprint",
-        "relic": "Meso Y2"
-      },
-      {
-        "item": "Yareli Prime Chassis Blueprint",
         "relic": "Neo A16"
-      },
-      {
-        "item": "Yareli Prime Systems Blueprint",
-        "relic": "Neo Y2"
       }
     ],
     "Akbronco Prime": [
@@ -814,7 +1794,5 @@
         "relic": "Meso V17"
       }
     ]
-  },
-  "added": {},
-  "removed": {}
+  }
 }

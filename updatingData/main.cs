@@ -28,7 +28,8 @@ var dateService = new DateService();
 var writeJsonDownloadImg = services.GetRequiredService<WriteJsonDownloadImg>();
 var varziaService = services.GetRequiredService<VarziaService>();
 
-var date = await dateService.ReadingDateMain();
+bool? dateUpdate = await dateService.ReadingDateUpdate();
+bool? dateUdateRelic = await dateService.ReadingDateUpdateRelic();
 var updateVarzia = await dateService.ReadingDateVarzia();
 
 
@@ -65,7 +66,7 @@ else
 
 
 
-if (DateTime.Now.Date >= date)
+if ((dateUpdate ?? false) || (dateUdateRelic ?? false))
 {
     await dateService.RecordDate();
 
