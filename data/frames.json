@@ -2,20 +2,20 @@
   "frames": [
     "Yareli Prime",
     "Styanax Prime",
-    "Citrine Prime",
-    "Caliban Prime",
-    "Voruna Prime",
-    "Gyre Prime",
-    "Nyx Prime",
-    "Valkyr Prime",
     "Mag Prime",
     "Ember Prime",
     "Frost Prime",
     "Mesa Prime",
+    "Citrine Prime",
+    "Caliban Prime",
+    "Voruna Prime",
     "Kullervo Prime",
+    "Gyre Prime",
+    "Nyx Prime",
     "Volt Prime",
     "Nova Prime",
     "Ash Prime",
+    "Valkyr Prime",
     "Rhino Prime",
     "Loki Prime",
     "Hydroid Prime",
@@ -55,11 +55,11 @@
     "Zephyr Prime"
   ],
   "sentinels": [
+    "Carrier Prime",
+    "Wyrm Prime",
     "Odonata Prime",
     "Nautilus Prime",
     "Helios Prime",
-    "Carrier Prime",
-    "Dethcube Prime",
-    "Wyrm Prime"
+    "Dethcube Prime"
   ]
 }

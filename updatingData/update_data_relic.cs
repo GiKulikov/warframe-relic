@@ -642,14 +642,8 @@ namespace updatingDataRelic
             var obj = JsonNode.Parse(jsonData)!.AsObject();
             if(obj["dateUpdateRelic"] == null) return true;
             var lastUpdateDate = obj["dateUpdateRelic"]?.GetValue<string>();
-
-            var parseLastUpdateDate = DateTime.Parse(lastUpdateDate);
-
+            var parseLastUpdateDate = DateTime.Parse(lastUpdateDate!);
             return actualDate.Date > parseLastUpdateDate.Date;
-
-
-
-
         }
         public async Task<DateTime> ReadingDateVarzia()
         {

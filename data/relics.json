@@ -17,9 +17,7 @@
     "Neo Y2",
     "Neo C10",
     "Axi C12",
-    "Axi C13"
-  ],
-  "added": [
+    "Axi C13",
     "Lith P10",
     "Lith V12",
     "Lith G15",
@@ -27,7 +25,6 @@
     "Lith R6",
     "Meso V18",
     "Meso S16",
-    "Meso V20",
     "Meso D10",
     "Neo C12",
     "Neo A17",
@@ -59,5 +56,8 @@
     "Axi F6",
     "Axi S22",
     "Meso V19"
+  ],
+  "added": [
+    "Meso V21"
   ]
 }

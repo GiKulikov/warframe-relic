@@ -80,7 +80,7 @@ export async function init() {
   try {
     const res = await fetch(`${BASE}data/last_update.json`);
     const data = await res.json();
-    if (dateElem) dateElem.textContent = `${dict.general.common.date_update} ${data.date}`;
+    if (dateElem) dateElem.textContent = `${dict.general.common.date_update} ${data.dateUpdateRelic}`;
   } catch (err) {
     if (dateElem) dateElem.textContent = `${dict.general.common.loading}`;
   }
