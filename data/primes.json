@@ -120,6 +120,10 @@
       {
         "item": "Vitrica Prime Blade",
         "relic": "Neo C12"
+      },
+      {
+        "item": "Vitrica Prime Handle",
+        "relic": "Meso V21"
       }
     ],
     "Bronco Prime": [
@@ -480,6 +484,10 @@
       {
         "item": "Carrier Prime Systems",
         "relic": "Meso S23"
+      },
+      {
+        "item": "Carrier Prime Blueprint",
+        "relic": "Axi B13"
       }
     ],
     "Vectis Prime": [
@@ -534,6 +542,10 @@
       {
         "item": "Kestrel Prime Grip",
         "relic": "Meso K9"
+      },
+      {
+        "item": "Kestrel Prime Blade",
+        "relic": "Meso V21"
       }
     ],
     "Caliban Prime": [
@@ -782,6 +794,10 @@
       {
         "item": "Kompressa Prime Barrel",
         "relic": "Neo K10"
+      },
+      {
+        "item": "Kompressa Prime Receiver",
+        "relic": "Meso V21"
       }
     ],
     "Rauta Prime": [
@@ -880,6 +896,10 @@
       {
         "item": "Paris Prime Lower Limb",
         "relic": "Neo R6"
+      },
+      {
+        "item": "Paris Prime Upper Limb",
+        "relic": "Meso V21"
       }
     ],
     "Lex Prime": [
@@ -918,6 +938,10 @@
       {
         "item": "Lex Prime Blueprint",
         "relic": "Neo Y2"
+      },
+      {
+        "item": "Lex Prime Blueprint",
+        "relic": "Meso V21"
       }
     ],
     "Nyx Prime": [
@@ -1194,6 +1218,10 @@
       {
         "item": "Wyrm Prime Carapace",
         "relic": "Neo L9"
+      },
+      {
+        "item": "Wyrm Prime Blueprint",
+        "relic": "Meso V19"
       }
     ],
     "Dakra Prime": [
@@ -1279,50 +1307,7 @@
       }
     ]
   },
-  "added": {
-    "Vitrica Prime": [
-      {
-        "item": "Vitrica Prime Handle",
-        "relic": "Meso V21"
-      }
-    ],
-    "Carrier Prime": [
-      {
-        "item": "Carrier Prime Blueprint",
-        "relic": "Axi B13"
-      }
-    ],
-    "Kestrel Prime": [
-      {
-        "item": "Kestrel Prime Blade",
-        "relic": "Meso V21"
-      }
-    ],
-    "Kompressa Prime": [
-      {
-        "item": "Kompressa Prime Receiver",
-        "relic": "Meso V21"
-      }
-    ],
-    "Paris Prime": [
-      {
-        "item": "Paris Prime Upper Limb",
-        "relic": "Meso V21"
-      }
-    ],
-    "Lex Prime": [
-      {
-        "item": "Lex Prime Blueprint",
-        "relic": "Meso V21"
-      }
-    ],
-    "Wyrm Prime": [
-      {
-        "item": "Wyrm Prime Blueprint",
-        "relic": "Meso V19"
-      }
-    ]
-  },
+  "added": {},
   "removed": {
     "Vadarya Prime": [
       {
